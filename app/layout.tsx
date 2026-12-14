@@ -1,4 +1,16 @@
-import type { Metadata } from 'next';
-import './globals.css';
-export const metadata: Metadata = { title: 'SeatBUS — Manajemen Rombongan', description: 'Atur armada, peserta, denah kursi dan absensi perjalanan dalam satu tempat.' };
-export default function RootLayout({children}: Readonly<{children:React.ReactNode}>) {return <html lang="id"><body>{children}</body></html>}
+import type { Metadata } from "next";
+import "./globals.css";
+export const metadata: Metadata = {
+  title: "SeatBUS — Manajemen Rombongan",
+  description:
+    "Atur armada, peserta, denah kursi dan absensi perjalanan dalam satu tempat.",
+};
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
+  return (
+    <html lang="id">
+      <body>{children}</body>
+    </html>
+  );
+}
